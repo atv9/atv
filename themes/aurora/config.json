@@ -1,1 +1,78 @@
+{
+  "boot_to_live_tv": false,
+  "live_tv_package": "com.ottplay.ottplay",
+  "background_color": "#00000000",
+  "open_on_start_choice": true,
+  "open_on_start_on_wake": true,
 
+// Обои
+    "wallpaperEnabled": false,
+    "wallpaper": true,
+//  "wallpaper_captions": true,
+//  "wallpaper_rotation_minutes": 1,
+//  "wallpaper_order": "shuffle",
+//  "wallpaper_true_color": true,
+//  "wallpaper_dim": 0,
+
+// Верхний ряд
+  "app_library": true,
+  "launcher_settings_button": true,
+  "library_button": true,
+  "app_library_selection": true,
+  "show_library_pill": false,
+  "library_ok_opens": false,
+  "show_network_pill": true,
+  "show_inputs_pill": true,
+  "vpn_pill": true,
+  "icon_only_buttons": true,
+  "icon_only_inputs": true,
+  "reorder_button": false,
+  "top_menu": true,
+  "handle_view_inputs": true,
+
+// Док панель
+//  "dock_glass": true,
+//  "dock_opacity": 30,
+//  "dock_band": true,
+//  "dock_band_all": true,
+//  "dock_title": true,
+//  "dock_rows": true,
+  "fill_dock": true,
+  "columns": 8,
+//  "rows_below_dock": 0,
+  "single_row": true,
+//  "dock_even_padding": true,
+//  "fade_rows": false,
+//  "focus_overshoot": true,
+//  "tile_menu": false,
+//  "uniform_tiles": false,
+
+// Часы
+//  "clock_format": "system",
+//  "header_white": false,
+//  "date_below_clock": false,
+//  "date_single_line": false,
+//  "show_greeting": true,
+//  "greeting_name": "4PDA С НОВЫМ ГОДОМ!",
+//  "show_stats": true,
+
+// Заставка с часами
+  "clock_wallpaper": false,
+  "clock_wallpaper_dim": 30,
+//  "home_idle_clock_minutes": false,
+//  "back_opens_clock": false,
+
+
+//  "settings_button_panel": true,
+
+
+//  "ambient_glow": true,
+
+
+//  "app_glow": false,
+  "reduced_motion": true,
+  "glow_snap": true,
+  "animations": true,
+  "advanced_effects": true
+
+}
